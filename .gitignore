@@ -1,0 +1,11 @@
+# Windows and editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Made by .github/publish.cjs (the Pages workflow; --list for local offline tests).
+/offline.json
+/_site/
+
+# AI helper instructions: kept on this computer, not published (game repos hold only the game).
+/AGENTS.md
